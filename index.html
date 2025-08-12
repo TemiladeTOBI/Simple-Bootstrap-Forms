@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container-fluid row">
+        <div id="header-div" class="bg-success text-light col-6 p-5">
+            <h1>New Prospective Student</h1>
+            <h3>Create your myNTI Student Account to get started with the new student registration</h3>
+        </div>
+        <div id="form-div" class="col-6 p-5">
+            <h3 class="p-2">Start Application</h3>
+            <div id="form-grid" class="container-fluid row">
+                <div class="form-card col-6">
+                    <label for="f_name">First Name</label><br>
+                    <input class="form-control" id="f_name" type="text" placeholder="Type Name">
+                </div>
+                <div class="form-card col-6">
+                    <label for="o_name">Other Name</label><br>
+                    <input class="form-control" id="o_name" type="text" placeholder="Type Other Name">
+                </div>
+                <div class="form-card col-6">
+                    <label for="f_name">Surname</label><br>
+                    <input class="form-control" id="s_name" type="text" placeholder="Type Surname">
+                </div>
+                <div class="form-card col-6">
+                    <label for="mail_addr">Email Address</label><br>
+                    <input class="form-control" id="mail_addr" type="text" placeholder="Type Email">
+                </div>
+                <div class="form-card col-6">
+                    <label for="m_num">Mobile Number</label><br>
+                    <input class="form-control" id="m_num" type="text" placeholder="080 3453 000">
+                </div>
+                <div class="form-card col-6">
+                    <label for="gender">Gender</label><br>
+                    <input class="form-control" id="gender" type="text" placeholder="Select Gender">
+                </div>
+                <div class="form-card col-6">
+                    <label for="dob">Date of Birth</label><br>
+                    <input class="form-control" id="dob" type="date">
+                </div>
+                <div class="form-card col-6">
+                    <label for="m_status">Marital Status</label><br>
+                    <select class="form-control" id="m_status" type="text" placeholder="Select Status">
+                        <option value="none" disabled>None</option>
+                        <option value="in_relationship">I Get Bae</option>
+                        <option value="khv">Forever Single</option>
+                    </select>
+                </div>
+                <div class="form-card col-6">
+                    <label for="m_retarded">Mentally Retarded??</label><br>
+                    <input class="form-control" id="m_retarded" type="text" placeholder="None">
+                </div>
+                <div class="form-card col-6">
+                    <label for="o_disable">Other Disability</label><br>
+                    <input class="form-control" id="o_disable" type="text" placeholder="None">
+                </div>
+                <div class="form-card col-6">
+                    <label for="ch_p">Choose Password</label><br>
+                    <input class="form-control" id="ch_p" type="text" placeholder="Type Password">
+                </div>
+                <div class="form-card col-6">
+                    <label for="co_p">Confirm Password</label><br>
+                    <input class="form-control" id="co_p" type="text" placeholder="Confirm Password">
+                </div>
+            </div>
+            <button type="submit" class="btn bg-success mt-3">Apply</button>
+        </div>
+    </main>
+</body>
+
+</html>
